@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Debug Generator</string>
+    <string name="subtitle_header">مولّد بيانات الأجهزة • GMT+08:00 سنغافورة</string>
+
+    <string name="section_inputs">إعدادات الحقول القابلة للتعديل</string>
+    <string name="section_preview">معاينة التقرير المولّد</string>
+
+    <string name="hint_phone">PHONE</string>
+    <string name="hint_pn">pn</string>
+    <string name="hint_ccode">CCode</string>
+    <string name="hint_entry_point">Entry point (method=)</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_version">Version</string>
+    <string name="hint_email">EMAIL</string>
+    <string name="hint_message">MESSAGE</string>
+
+    <string name="btn_generate">توليد جديد</string>
+    <string name="btn_copy">نسخ</string>
+    <string name="btn_export">تصدير TXT</string>
+    <string name="btn_sync_phone">مزامنة من PHONE</string>
+    <string name="btn_reset">افتراضي</string>
+    <string name="switch_auto_export">تصدير تلقائي لملف debug.txt عند كل توليد</string>
+
+    <string name="label_device">الجهاز:</string>
+    <string name="label_time">الوقت (SGT):</string>
+    <string name="label_anid">ANID:</string>
+    <string name="label_path">مسار الحفظ (اضغط للنسخ):</string>
+    <string name="export_status_ready">جاهز للتصدير</string>
+    <string name="export_status_saved">تم حفظ debug.txt (%1$d بايت)</string>
+
+    <string name="toast_copied">تم نسخ النص إلى الحافظة</string>
+    <string name="toast_path_copied">تم نسخ مسار الملف</string>
+    <string name="toast_exported">تم التصدير إلى:
+%1$s</string>
+    <string name="toast_generated_and_exported">تم التوليد والتصدير التلقائي بنجاح</string>
+    <string name="toast_synced">تمت مزامنة pn و CCode و Entry point من PHONE</string>
+    <string name="toast_enter_phone_first">أدخل رقم الهاتف في خانة PHONE أولاً</string>
+    <string name="toast_reset">تمت استعادة القيم الافتراضية</string>
+</resources>

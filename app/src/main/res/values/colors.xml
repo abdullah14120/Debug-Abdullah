@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0F766E</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_secondary">#0369A1</color>
+    <color name="surface_bg">#F1F5F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="code_bg">#0F172A</color>
+    <color name="code_text">#E2E8F0</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="stroke_subtle">#CBD5E1</color>
+    <color name="badge_bg">#E0F2FE</color>
+    <color name="badge_text">#0369A1</color>
+    <color name="ic_launcher_background">#0F172A</color>
+</resources>
