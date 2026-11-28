@@ -12,14 +12,14 @@ data class ReportConfig(
     val appPackage: String = DEFAULT_APP_PACKAGE
 ) {
     companion object {
-        const val DEFAULT_PHONE = "111111111111"
+        const val DEFAULT_PHONE = "967"
         const val DEFAULT_EMAIL = "atnfsek@gmail.com"
-        const val DEFAULT_MESSAGE = "hi"
-        const val DEFAULT_CCODE = "111 111111111"
-        const val DEFAULT_DESCRIPTION = "1.0"
-        const val DEFAULT_VERSION = "1.0"
-        const val DEFAULT_ENTRY_POINT_NUMBER = "111111111"
-        const val DEFAULT_PN = "111111111111"
+        const val DEFAULT_MESSAGE = "SMS AND MISSED CALL PROBLEM"
+        const val DEFAULT_CCODE = "967 111111111"
+        const val DEFAULT_DESCRIPTION = "2.26.46.83"
+        const val DEFAULT_VERSION = "2.26.46.83"
+        const val DEFAULT_ENTRY_POINT_NUMBER = "967"
+        const val DEFAULT_PN = "967"
         const val DEFAULT_APP_PACKAGE = "com.whatsapp"
     }
 }
